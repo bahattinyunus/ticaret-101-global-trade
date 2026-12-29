@@ -2,9 +2,6 @@
 
 # 🌍 Ticaret 101: Küresel Ticaret ve Değer Bilimi Akademisi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **"Evrensel, Tarafsız ve Herkes İçin Erişilebilir Ticaret Eğitimi"**
 
 `ticaret-101`, ticaretin evrensel prensiplerini, ekonomik temellerini ve stratejik mekanizmalarını **tarafsız** bir perspektifle sunan açık kaynaklı bir eğitim platformudur. Bu proje, ticareti sadece belirli bir kesimin uzmanlığı olmaktan çıkarıp, onu her birey için anlaşılır ve uygulanabilir bir "değer bilimi" haline getirmeyi amaçlar.
